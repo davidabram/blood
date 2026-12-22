@@ -12,6 +12,8 @@ __pycache__/
 ._*
 .DS_Store
 /blood
+/result
+/result-*
 *.o
 *.a
 *.so
